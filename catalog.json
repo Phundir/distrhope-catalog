@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:57:26Z",
+  "updated_at": "2026-12-05T07:46:47Z",
   "distros": [
     {
       "id": "archlinux",
@@ -924,20 +924,20 @@
     {
       "id": "opensuse-tumbleweed",
       "name": "openSUSE Tumbleweed",
-      "version": "20261202",
+      "version": "20261203",
       "edition": "DVD (installeur)",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261202-Media.iso",
-        "size_bytes": 4672454656,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261203-Media.iso",
+        "size_bytes": 4673503232,
         "checksum": {
           "algo": "sha256",
-          "value": "5069dcb7031ca48601656c96fdae0506673a133a478aa4ba686b2aaa8d07c681"
+          "value": "00bfea948aeb3f5ea8c989e41ccdae2286e3f5b9b40e47e7e1ed97dc49c613dd"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261202-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261202-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261203-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261203-Media.iso"
         ]
       },
       "min_size_gib": 30,
@@ -959,21 +959,21 @@
     {
       "id": "opensuse-tumbleweed-kde",
       "name": "openSUSE Tumbleweed",
-      "version": "20261202",
+      "version": "20261203",
       "edition": "Live",
       "desktop": "KDE Plasma",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261202-Media.iso",
-        "size_bytes": 1306126336,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261203-Media.iso",
+        "size_bytes": 1306247168,
         "checksum": {
           "algo": "sha256",
-          "value": "c9c32c7446669a24cd844075dad8f0b368a7f2e4e66e7303a258f801affe7152"
+          "value": "a33a7674092e5bd6d276c8ac51cd6f0bf94358cde6536ba94034f876e2c3249b"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261202-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261202-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261203-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261203-Media.iso"
         ]
       },
       "min_size_gib": 30,
@@ -995,21 +995,21 @@
     {
       "id": "opensuse-tumbleweed-gnome",
       "name": "openSUSE Tumbleweed",
-      "version": "20261202",
+      "version": "20261203",
       "edition": "Live",
       "desktop": "GNOME",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261202-Media.iso",
-        "size_bytes": 1309310976,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261203-Media.iso",
+        "size_bytes": 1309390848,
         "checksum": {
           "algo": "sha256",
-          "value": "8dc45a4373171cf3bfbcfd9bce1f087006083e80d8da63915f9ca2aa3c299429"
+          "value": "642f299ffba8a43813fe8cddf1d7807bee4301fe7506f72b10ca9a32094357e7"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261202-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261202-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261203-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261203-Media.iso"
         ]
       },
       "min_size_gib": 30,
