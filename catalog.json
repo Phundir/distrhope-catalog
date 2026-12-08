@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T02:00:46Z",
+  "updated_at": "2026-12-08T18:28:10Z",
   "distros": [
     {
       "id": "archlinux",
@@ -1058,22 +1058,22 @@
     {
       "id": "nixos-graphical",
       "name": "NixOS",
-      "version": "26.11.937.dd3cfcafd316",
+      "version": "26.11.1344.c8885d2a398f",
       "edition": "Graphical",
       "desktop": "GNOME / KDE Plasma (au choix)",
       "arch": "x86_64",
       "profile": "nixos",
       "iso": {
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.937.dd3cfcafd316/nixos-graphical-26.11.937.dd3cfcafd316-x86_64-linux.iso",
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.1344.c8885d2a398f/nixos-graphical-26.11.1344.c8885d2a398f-x86_64-linux.iso",
         "size_bytes": 4009754624,
         "checksum": {
           "algo": "sha256",
-          "value": "0bc0c79a1e5fdad1be92e40f5a159355f40fb4278797b7c6d0d000a8a45fd04d"
+          "value": "70251200f3a064d4906b21a164d53fc65386c11eec7ed0b2e2f94de2eb398a05"
         }
       },
       "min_size_gib": 30,
       "recommended_size_gib": 60,
-      "release_date": "2026-12-04",
+      "release_date": "2026-12-08",
       "homepage": "https://nixos.org",
       "tags": [
         "declarative"
