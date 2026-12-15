@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:27:36Z",
+  "updated_at": "2026-12-15T13:57:28Z",
   "distros": [
     {
       "id": "archlinux",
@@ -924,25 +924,25 @@
     {
       "id": "opensuse-tumbleweed",
       "name": "openSUSE Tumbleweed",
-      "version": "20261210",
+      "version": "20261212",
       "edition": "DVD (installeur)",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso",
-        "size_bytes": 4663017472,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261212-Media.iso",
+        "size_bytes": 4664066048,
         "checksum": {
           "algo": "sha256",
-          "value": "231a92dcbe4bf78bd4c0528c77d1532489b06fd80560c3541b9c7e5761a4a153"
+          "value": "a847a642246d67d7eb74fd245297c7d8416b68afd4954f1842003bafd8d8bf5e"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261212-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261212-Media.iso"
         ]
       },
       "min_size_gib": 30,
       "recommended_size_gib": 50,
-      "release_date": "2026-12-11",
+      "release_date": "2026-12-13",
       "homepage": "https://www.opensuse.org",
       "tags": [
         "rolling"
@@ -959,26 +959,26 @@
     {
       "id": "opensuse-tumbleweed-kde",
       "name": "openSUSE Tumbleweed",
-      "version": "20261210",
+      "version": "20261212",
       "edition": "Live",
       "desktop": "KDE Plasma",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261210-Media.iso",
-        "size_bytes": 1305845760,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261212-Media.iso",
+        "size_bytes": 1306585088,
         "checksum": {
           "algo": "sha256",
-          "value": "9a4cc20903d1b2c229a992f032489e010e4cfc0c97901b08559289e7ac820933"
+          "value": "a09c03df6b63ed91e92bdde8dcfbe5213fc2f2fce0d98f23a07a026209c0fdf0"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261210-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261210-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261212-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261212-Media.iso"
         ]
       },
       "min_size_gib": 30,
       "recommended_size_gib": 50,
-      "release_date": "2026-12-11",
+      "release_date": "2026-12-13",
       "homepage": "https://www.opensuse.org",
       "tags": [
         "rolling"
@@ -995,26 +995,26 @@
     {
       "id": "opensuse-tumbleweed-gnome",
       "name": "openSUSE Tumbleweed",
-      "version": "20261210",
+      "version": "20261212",
       "edition": "Live",
       "desktop": "GNOME",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261210-Media.iso",
-        "size_bytes": 1311201280,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261212-Media.iso",
+        "size_bytes": 1311954944,
         "checksum": {
           "algo": "sha256",
-          "value": "fd96447a1736ece1c3ec2b844c377cb30379701e8651db94558c6eb16269eb9d"
+          "value": "e004ab37c455deac436121c9d78bf72dc998e10f25799ed4e201fa325c09b218"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261210-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261210-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261212-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261212-Media.iso"
         ]
       },
       "min_size_gib": 30,
       "recommended_size_gib": 50,
-      "release_date": "2026-12-11",
+      "release_date": "2026-12-13",
       "homepage": "https://www.opensuse.org",
       "tags": [
         "rolling"
@@ -1058,22 +1058,22 @@
     {
       "id": "nixos-graphical",
       "name": "NixOS",
-      "version": "26.11.2320.ff8c1669a92f",
+      "version": "26.11.2553.58ac2f0e900f",
       "edition": "Graphical",
       "desktop": "GNOME / KDE Plasma (au choix)",
       "arch": "x86_64",
       "profile": "nixos",
       "iso": {
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2320.ff8c1669a92f/nixos-graphical-26.11.2320.ff8c1669a92f-x86_64-linux.iso",
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2553.58ac2f0e900f/nixos-graphical-26.11.2553.58ac2f0e900f-x86_64-linux.iso",
         "size_bytes": 4010803200,
         "checksum": {
           "algo": "sha256",
-          "value": "43491db9dac69fc606c9526a996001a1f0632b4cdfc37e91dbd9c90f5f069be1"
+          "value": "e35909f5c9ec5915a9e41289d954e32fa27b1ba6b310cc47a63cfadc8e21e961"
         }
       },
       "min_size_gib": 30,
       "recommended_size_gib": 60,
-      "release_date": "2026-12-12",
+      "release_date": "2026-12-15",
       "homepage": "https://nixos.org",
       "tags": [
         "declarative"
