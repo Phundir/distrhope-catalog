@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T08:35:07Z",
+  "updated_at": "2026-12-17T05:53:11Z",
   "distros": [
     {
       "id": "archlinux",
@@ -745,26 +745,26 @@
     {
       "id": "linuxmint-cinnamon",
       "name": "Linux Mint",
-      "version": "22.3",
+      "version": "27",
       "edition": "Desktop",
       "desktop": "Cinnamon",
       "arch": "x86_64",
       "profile": "debian",
       "iso": {
-        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
-        "size_bytes": 3091660800,
+        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso",
+        "size_bytes": 3322363904,
         "checksum": {
           "algo": "sha256",
-          "value": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4"
+          "value": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec"
         },
         "mirrors": [
-          "https://ftp.fau.de/mint/iso/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
-          "https://mirrors.layeronline.com/linuxmint/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
+          "https://ftp.fau.de/mint/iso/stable/27/linuxmint-27-cinnamon-64bit.iso",
+          "https://mirrors.layeronline.com/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso"
         ]
       },
       "min_size_gib": 25,
       "recommended_size_gib": 50,
-      "release_date": "2026-01-08",
+      "release_date": "2026-12-14",
       "homepage": "https://linuxmint.com",
       "tags": [
         "stable",
@@ -774,26 +774,26 @@
     {
       "id": "linuxmint-mate",
       "name": "Linux Mint",
-      "version": "22.3",
+      "version": "27",
       "edition": "Desktop",
       "desktop": "MATE",
       "arch": "x86_64",
       "profile": "debian",
       "iso": {
-        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-mate-64bit.iso",
-        "size_bytes": 3134275584,
+        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-mate-64bit.iso",
+        "size_bytes": 3399122944,
         "checksum": {
           "algo": "sha256",
-          "value": "7609294da613b75eea89bb918292125e9f06418a368136fb190466e15bf8c373"
+          "value": "0c15e6846a78485f371829cbe106545bd4fe76f5e7bfffa42323f04c17abbe18"
         },
         "mirrors": [
-          "https://ftp.fau.de/mint/iso/stable/22.3/linuxmint-22.3-mate-64bit.iso",
-          "https://mirrors.layeronline.com/linuxmint/stable/22.3/linuxmint-22.3-mate-64bit.iso"
+          "https://ftp.fau.de/mint/iso/stable/27/linuxmint-27-mate-64bit.iso",
+          "https://mirrors.layeronline.com/linuxmint/stable/27/linuxmint-27-mate-64bit.iso"
         ]
       },
       "min_size_gib": 25,
       "recommended_size_gib": 50,
-      "release_date": "2026-01-08",
+      "release_date": "2026-12-14",
       "homepage": "https://linuxmint.com",
       "tags": [
         "stable",
@@ -803,26 +803,26 @@
     {
       "id": "linuxmint-xfce",
       "name": "Linux Mint",
-      "version": "22.3",
+      "version": "27",
       "edition": "Desktop",
       "desktop": "Xfce",
       "arch": "x86_64",
       "profile": "debian",
       "iso": {
-        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-xfce-64bit.iso",
-        "size_bytes": 3033710592,
+        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso",
+        "size_bytes": 3271557120,
         "checksum": {
           "algo": "sha256",
-          "value": "45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776"
+          "value": "fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25"
         },
         "mirrors": [
-          "https://ftp.fau.de/mint/iso/stable/22.3/linuxmint-22.3-xfce-64bit.iso",
-          "https://mirrors.layeronline.com/linuxmint/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
+          "https://ftp.fau.de/mint/iso/stable/27/linuxmint-27-xfce-64bit.iso",
+          "https://mirrors.layeronline.com/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso"
         ]
       },
       "min_size_gib": 25,
       "recommended_size_gib": 50,
-      "release_date": "2026-01-08",
+      "release_date": "2026-12-14",
       "homepage": "https://linuxmint.com",
       "tags": [
         "stable",
@@ -924,25 +924,25 @@
     {
       "id": "opensuse-tumbleweed",
       "name": "openSUSE Tumbleweed",
-      "version": "20261214",
+      "version": "20261215",
       "edition": "DVD (installeur)",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261214-Media.iso",
-        "size_bytes": 4668260352,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso",
+        "size_bytes": 4672454656,
         "checksum": {
           "algo": "sha256",
-          "value": "8a170e93bb5c4f3351f198f67d4e4b7649687eab0159d3cb321fc1d802216166"
+          "value": "7bd5bc0a444d8d30ff8be5cc722991352253e422893d8320b918fa6732ad24fe"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261214-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261214-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso"
         ]
       },
       "min_size_gib": 30,
       "recommended_size_gib": 50,
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-16",
       "homepage": "https://www.opensuse.org",
       "tags": [
         "rolling"
@@ -959,26 +959,26 @@
     {
       "id": "opensuse-tumbleweed-kde",
       "name": "openSUSE Tumbleweed",
-      "version": "20261214",
+      "version": "20261215",
       "edition": "Live",
       "desktop": "KDE Plasma",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261214-Media.iso",
-        "size_bytes": 1306759168,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261215-Media.iso",
+        "size_bytes": 1309845504,
         "checksum": {
           "algo": "sha256",
-          "value": "f1b5d76039026f444849eeebd546e049feade96a6c9966502f5d30fc56e44d32"
+          "value": "933051303228cbfa46fbc8e748d92bf9108d2b3ed0e531aafb29b6d59745172c"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261214-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261214-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261215-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261215-Media.iso"
         ]
       },
       "min_size_gib": 30,
       "recommended_size_gib": 50,
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-16",
       "homepage": "https://www.opensuse.org",
       "tags": [
         "rolling"
@@ -995,26 +995,26 @@
     {
       "id": "opensuse-tumbleweed-gnome",
       "name": "openSUSE Tumbleweed",
-      "version": "20261214",
+      "version": "20261215",
       "edition": "Live",
       "desktop": "GNOME",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261214-Media.iso",
-        "size_bytes": 1311143936,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261215-Media.iso",
+        "size_bytes": 1310687232,
         "checksum": {
           "algo": "sha256",
-          "value": "fb7765393f53ffbb24ce3dd2570e63b0b9045853aa8901878d9a6e48181fa5bd"
+          "value": "41db93d90636e3e29763e93b3d1f92b309db5b6d699691cd68cdbf1ae15ff83f"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261214-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261214-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261215-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261215-Media.iso"
         ]
       },
       "min_size_gib": 30,
       "recommended_size_gib": 50,
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-16",
       "homepage": "https://www.opensuse.org",
       "tags": [
         "rolling"
@@ -1058,22 +1058,22 @@
     {
       "id": "nixos-graphical",
       "name": "NixOS",
-      "version": "26.11.2553.58ac2f0e900f",
+      "version": "26.11.2683.1a164748c5d5",
       "edition": "Graphical",
       "desktop": "GNOME / KDE Plasma (au choix)",
       "arch": "x86_64",
       "profile": "nixos",
       "iso": {
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2553.58ac2f0e900f/nixos-graphical-26.11.2553.58ac2f0e900f-x86_64-linux.iso",
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2683.1a164748c5d5/nixos-graphical-26.11.2683.1a164748c5d5-x86_64-linux.iso",
         "size_bytes": 4010803200,
         "checksum": {
           "algo": "sha256",
-          "value": "e35909f5c9ec5915a9e41289d954e32fa27b1ba6b310cc47a63cfadc8e21e961"
+          "value": "026a4bb522194f6e08589ea2b4731c167ab6a57ebf65ba40e759e1d3fd0fccd5"
         }
       },
       "min_size_gib": 30,
       "recommended_size_gib": 60,
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-16",
       "homepage": "https://nixos.org",
       "tags": [
         "declarative"
