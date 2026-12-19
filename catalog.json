@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T22:01:08Z",
+  "updated_at": "2026-12-19T21:19:12Z",
   "distros": [
     {
       "id": "archlinux",
@@ -743,6 +743,93 @@
       }
     },
     {
+      "id": "linuxmint-cinnamon",
+      "name": "Linux Mint",
+      "version": "27",
+      "edition": "Desktop",
+      "desktop": "Cinnamon",
+      "arch": "x86_64",
+      "profile": "debian",
+      "iso": {
+        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso",
+        "size_bytes": 3322363904,
+        "checksum": {
+          "algo": "sha256",
+          "value": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec"
+        },
+        "mirrors": [
+          "https://ftp.fau.de/mint/iso/stable/27/linuxmint-27-cinnamon-64bit.iso",
+          "https://mirrors.layeronline.com/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso"
+        ]
+      },
+      "min_size_gib": 25,
+      "recommended_size_gib": 50,
+      "release_date": "2026-12-14",
+      "homepage": "https://linuxmint.com",
+      "tags": [
+        "stable",
+        "beginner"
+      ]
+    },
+    {
+      "id": "linuxmint-mate",
+      "name": "Linux Mint",
+      "version": "27",
+      "edition": "Desktop",
+      "desktop": "MATE",
+      "arch": "x86_64",
+      "profile": "debian",
+      "iso": {
+        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-mate-64bit.iso",
+        "size_bytes": 3399122944,
+        "checksum": {
+          "algo": "sha256",
+          "value": "0c15e6846a78485f371829cbe106545bd4fe76f5e7bfffa42323f04c17abbe18"
+        },
+        "mirrors": [
+          "https://ftp.fau.de/mint/iso/stable/27/linuxmint-27-mate-64bit.iso",
+          "https://mirrors.layeronline.com/linuxmint/stable/27/linuxmint-27-mate-64bit.iso"
+        ]
+      },
+      "min_size_gib": 25,
+      "recommended_size_gib": 50,
+      "release_date": "2026-12-14",
+      "homepage": "https://linuxmint.com",
+      "tags": [
+        "stable",
+        "beginner"
+      ]
+    },
+    {
+      "id": "linuxmint-xfce",
+      "name": "Linux Mint",
+      "version": "27",
+      "edition": "Desktop",
+      "desktop": "Xfce",
+      "arch": "x86_64",
+      "profile": "debian",
+      "iso": {
+        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso",
+        "size_bytes": 3271557120,
+        "checksum": {
+          "algo": "sha256",
+          "value": "fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25"
+        },
+        "mirrors": [
+          "https://ftp.fau.de/mint/iso/stable/27/linuxmint-27-xfce-64bit.iso",
+          "https://mirrors.layeronline.com/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso"
+        ]
+      },
+      "min_size_gib": 25,
+      "recommended_size_gib": 50,
+      "release_date": "2026-12-14",
+      "homepage": "https://linuxmint.com",
+      "tags": [
+        "stable",
+        "beginner"
+      ]
+    },
+    {
       "id": "popos-intel",
       "name": "Pop!_OS",
       "version": "24.04-20",
@@ -971,22 +1058,22 @@
     {
       "id": "nixos-graphical",
       "name": "NixOS",
-      "version": "26.11.2936.d33083e70a19",
+      "version": "26.11.3048.458eea23fac6",
       "edition": "Graphical",
       "desktop": "GNOME / KDE Plasma (au choix)",
       "arch": "x86_64",
       "profile": "nixos",
       "iso": {
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2936.d33083e70a19/nixos-graphical-26.11.2936.d33083e70a19-x86_64-linux.iso",
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3048.458eea23fac6/nixos-graphical-26.11.3048.458eea23fac6-x86_64-linux.iso",
         "size_bytes": 4010803200,
         "checksum": {
           "algo": "sha256",
-          "value": "2cac7aedf01fb40486d83c8883f30ea495676c2f1095ff9fd151b8d25f5f6816"
+          "value": "5eef487b530f32802060fe9cca55915a6f2cda28734247af4ea3f94c56d6a469"
         }
       },
       "min_size_gib": 30,
       "recommended_size_gib": 60,
-      "release_date": "2026-12-18",
+      "release_date": "2026-12-19",
       "homepage": "https://nixos.org",
       "tags": [
         "declarative"
