@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:19:12Z",
+  "updated_at": "2026-12-20T05:01:46Z",
   "distros": [
     {
       "id": "archlinux",
@@ -743,93 +743,6 @@
       }
     },
     {
-      "id": "linuxmint-cinnamon",
-      "name": "Linux Mint",
-      "version": "27",
-      "edition": "Desktop",
-      "desktop": "Cinnamon",
-      "arch": "x86_64",
-      "profile": "debian",
-      "iso": {
-        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso",
-        "size_bytes": 3322363904,
-        "checksum": {
-          "algo": "sha256",
-          "value": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec"
-        },
-        "mirrors": [
-          "https://ftp.fau.de/mint/iso/stable/27/linuxmint-27-cinnamon-64bit.iso",
-          "https://mirrors.layeronline.com/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso"
-        ]
-      },
-      "min_size_gib": 25,
-      "recommended_size_gib": 50,
-      "release_date": "2026-12-14",
-      "homepage": "https://linuxmint.com",
-      "tags": [
-        "stable",
-        "beginner"
-      ]
-    },
-    {
-      "id": "linuxmint-mate",
-      "name": "Linux Mint",
-      "version": "27",
-      "edition": "Desktop",
-      "desktop": "MATE",
-      "arch": "x86_64",
-      "profile": "debian",
-      "iso": {
-        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-mate-64bit.iso",
-        "size_bytes": 3399122944,
-        "checksum": {
-          "algo": "sha256",
-          "value": "0c15e6846a78485f371829cbe106545bd4fe76f5e7bfffa42323f04c17abbe18"
-        },
-        "mirrors": [
-          "https://ftp.fau.de/mint/iso/stable/27/linuxmint-27-mate-64bit.iso",
-          "https://mirrors.layeronline.com/linuxmint/stable/27/linuxmint-27-mate-64bit.iso"
-        ]
-      },
-      "min_size_gib": 25,
-      "recommended_size_gib": 50,
-      "release_date": "2026-12-14",
-      "homepage": "https://linuxmint.com",
-      "tags": [
-        "stable",
-        "beginner"
-      ]
-    },
-    {
-      "id": "linuxmint-xfce",
-      "name": "Linux Mint",
-      "version": "27",
-      "edition": "Desktop",
-      "desktop": "Xfce",
-      "arch": "x86_64",
-      "profile": "debian",
-      "iso": {
-        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso",
-        "size_bytes": 3271557120,
-        "checksum": {
-          "algo": "sha256",
-          "value": "fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25"
-        },
-        "mirrors": [
-          "https://ftp.fau.de/mint/iso/stable/27/linuxmint-27-xfce-64bit.iso",
-          "https://mirrors.layeronline.com/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso"
-        ]
-      },
-      "min_size_gib": 25,
-      "recommended_size_gib": 50,
-      "release_date": "2026-12-14",
-      "homepage": "https://linuxmint.com",
-      "tags": [
-        "stable",
-        "beginner"
-      ]
-    },
-    {
       "id": "popos-intel",
       "name": "Pop!_OS",
       "version": "24.04-20",
@@ -924,25 +837,25 @@
     {
       "id": "opensuse-tumbleweed",
       "name": "openSUSE Tumbleweed",
-      "version": "20261216",
+      "version": "20261218",
       "edition": "DVD (installeur)",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso",
-        "size_bytes": 4672454656,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso",
+        "size_bytes": 4673503232,
         "checksum": {
           "algo": "sha256",
-          "value": "496f3357d08b55857fb0b942e03b8c92c08c163736108bb95203a22fc12bb9a0"
+          "value": "dd18001021e966edc133d1a05c3a6a260ee939237f9064375ee0829d873722ff"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso"
         ]
       },
       "min_size_gib": 30,
       "recommended_size_gib": 50,
-      "release_date": "2026-12-16",
+      "release_date": "2026-12-19",
       "homepage": "https://www.opensuse.org",
       "tags": [
         "rolling"
@@ -959,26 +872,26 @@
     {
       "id": "opensuse-tumbleweed-kde",
       "name": "openSUSE Tumbleweed",
-      "version": "20261216",
+      "version": "20261218",
       "edition": "Live",
       "desktop": "KDE Plasma",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261216-Media.iso",
-        "size_bytes": 1308395520,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261218-Media.iso",
+        "size_bytes": 1308727296,
         "checksum": {
           "algo": "sha256",
-          "value": "98b22b098e96bcefafb50623f3fc9c8cacb6517ab3862bdf7d07ae348126b01b"
+          "value": "a12920a09da6587ffc79b852d8204f4463d070ec7e9737931f0dcde2bc05eae8"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261216-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261216-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261218-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261218-Media.iso"
         ]
       },
       "min_size_gib": 30,
       "recommended_size_gib": 50,
-      "release_date": "2026-12-16",
+      "release_date": "2026-12-19",
       "homepage": "https://www.opensuse.org",
       "tags": [
         "rolling"
@@ -995,26 +908,26 @@
     {
       "id": "opensuse-tumbleweed-gnome",
       "name": "openSUSE Tumbleweed",
-      "version": "20261216",
+      "version": "20261218",
       "edition": "Live",
       "desktop": "GNOME",
       "arch": "x86_64",
       "profile": "opensuse",
       "iso": {
-        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261216-Media.iso",
-        "size_bytes": 1310734336,
+        "url": "https://downloadcontent.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261218-Media.iso",
+        "size_bytes": 1311365120,
         "checksum": {
           "algo": "sha256",
-          "value": "d922ffe0155cbf991b3bb267de9e30bf3c4048b77be77fa81b0b055fc769a6b4"
+          "value": "5c403bc2198969fe58d0dcdcb9f6d2d902edd4e52d8946ff2f9026edc45d3124"
         },
         "mirrors": [
-          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261216-Media.iso",
-          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261216-Media.iso"
+          "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261218-Media.iso",
+          "https://ftp.fau.de/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261218-Media.iso"
         ]
       },
       "min_size_gib": 30,
       "recommended_size_gib": 50,
-      "release_date": "2026-12-16",
+      "release_date": "2026-12-19",
       "homepage": "https://www.opensuse.org",
       "tags": [
         "rolling"
