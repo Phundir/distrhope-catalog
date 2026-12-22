@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T14:01:20Z",
+  "updated_at": "2026-12-22T23:07:48Z",
   "distros": [
     {
       "id": "archlinux",
@@ -899,22 +899,22 @@
     {
       "id": "kali-installer",
       "name": "Kali Linux",
-      "version": "2026.3",
+      "version": "2026.4",
       "edition": "Installer",
       "desktop": "Xfce",
       "arch": "x86_64",
       "profile": "debian",
       "iso": {
-        "url": "https://cdimage.kali.org/current/kali-linux-2026.3-installer-amd64.iso",
-        "size_bytes": 5047031808,
+        "url": "https://cdimage.kali.org/current/kali-linux-2026.4-installer-amd64.iso",
+        "size_bytes": 4912717824,
         "checksum": {
           "algo": "sha256",
-          "value": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f"
+          "value": "d5adef136e9d94ab207dd4d12418907b839692ceb759516cd2eeb65bef7da56e"
         }
       },
       "min_size_gib": 25,
       "recommended_size_gib": 50,
-      "release_date": "2026-10-09",
+      "release_date": "2026-12-09",
       "homepage": "https://www.kali.org",
       "tags": [
         "security",
